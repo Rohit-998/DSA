@@ -1,6 +1,6 @@
 # Striver DSA Practice (Java)
 
-This repository contains **120 Java solutions** covering arrays, pattern printing, recursion, sorting, binary search, trees, stacks, queues, linked lists, and bit manipulation — following the [Striver's A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/).
+This repository contains **121 Java solutions** covering arrays, pattern printing, recursion, sorting, binary search, trees, stacks, queues, linked lists, and bit manipulation — following the [Striver's A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/).
 
 Each problem includes **brute → better → optimal** approaches where applicable, with commented-out alternatives for learning.
 
@@ -17,6 +17,7 @@ Each problem includes **brute → better → optimal** approaches where applicab
 - `Stack/` - Stack data structure implementations and problems
 - `Queue/` - Queue data structure implementations and problems
 - `Linked List/` - Linked list data structure implementations and problems
+- `Two Pointers And Sliding Windows/` - Two pointers and sliding window problems
 
 ---
 
@@ -238,6 +239,7 @@ Note: Most pattern programs use nested loops and are typically O(N^2) time with 
 | `longestSubStringWithoutRepeatingChar.java` | Longest Substring Without Repeating Characters | Optimal: Sliding Window with hash array tracking last seen index, skip left pointer on duplicate | T=O(N) S=O(256) |
 | `MaxConsecutiveOnes3.java` | Max Consecutive Ones III | Optimal: Sliding Window with zero count, shrink window by moving left only once per step | T=O(N) S=O(1) |
 | `fruitIntoBaskets.java` | Fruit Into Baskets | Optimal: Sliding Window with HashMap tracking fruit counts, shrink left once per step when >2 types | T=O(N) S=O(3) |
+| `longestSubstringWithAtMostKDisChar.java` | Longest Substring with At Most K Distinct Characters | Optimal: Sliding Window with HashMap tracking character frequencies, shrink left once per step when >k distinct | T=O(N) S=O(256) |
 ---
 
 ## Notes
