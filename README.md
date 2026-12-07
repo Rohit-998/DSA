@@ -1,6 +1,6 @@
 # Striver DSA Practice (Java)
 
-This repository contains **122 Java solutions** covering arrays, pattern printing, recursion, sorting, binary search, trees, stacks, queues, linked lists, and bit manipulation — following the [Striver's A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/).
+This repository contains **123 Java solutions** covering arrays, pattern printing, recursion, sorting, binary search, trees, stacks, queues, linked lists, and bit manipulation — following the [Striver's A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/).
 
 Each problem includes **brute → better → optimal** approaches where applicable, with commented-out alternatives for learning.
 
@@ -155,6 +155,7 @@ Note: Most pattern programs use nested loops and are typically O(N^2) time with 
 | `inOrderTraversal.java`   | In-order Traversal of Binary Tree   | Recursive (Left → Root → Right) | T=O(N) S=O(N) |
 | `postOrderTraversal.java` | Post-order Traversal of Binary Tree | Recursive (Left → Right → Root) | T=O(N) S=O(N) |
 | `LevelOrderTraversal.java` | Level Order Traversal of Binary Tree | BFS using Queue, processing nodes level by level | T=O(N) S=O(N) |
+| `iterativePreorder.java` | Iterative Pre-order Traversal of Binary Tree | Iterative using Stack (Root → push Right → push Left) | T=O(N) S=O(N) |
 
 ---
 
