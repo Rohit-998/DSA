@@ -8,6 +8,7 @@ import java.util.Queue;
 import javax.swing.tree.TreeNode;
 
 public class LevelOrderTraversal {
+    // T=O(N) , S=O(N)
     public List<List<Integer>> levelOrder(TreeNode root) {
         Queue<TreeNode> queue = new ArrayDeque<>();
         List<List<Integer>> list = new ArrayList<>();

@@ -5,6 +5,7 @@ import java.util.Stack;
 import javax.swing.tree.TreeNode;
 
 public class iterPostOrderUsingOneStack {
+    // T=O(2N) , S=O(N)
     public static void print(TreeNode root) {
 
         TreeNode curr = root;

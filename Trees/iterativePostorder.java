@@ -6,6 +6,7 @@ import javax.swing.tree.TreeNode;
 
 public class iterativePostorder {
 
+    // T=O(N) , S=O(2N)
     public static void print(TreeNode root) {
 
         if (root == null)
