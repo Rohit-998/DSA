@@ -1,6 +1,6 @@
 # Striver DSA Practice (Java)
 
-This repository contains **127 Java solutions** covering arrays, pattern printing, recursion, sorting, binary search, trees, stacks, queues, linked lists, and bit manipulation — following the [Striver's A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/).
+This repository contains **128 Java solutions** covering arrays, pattern printing, recursion, sorting, binary search, trees, stacks, queues, linked lists, and bit manipulation — following the [Striver's A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/).
 
 Each problem includes **brute → better → optimal** approaches where applicable, with commented-out alternatives for learning.
 
@@ -160,6 +160,7 @@ Note: Most pattern programs use nested loops and are typically O(N^2) time with 
 | `iterativePostorder.java` | Iterative Post-order Traversal of Binary Tree | Iterative using 2 Stacks (st1: push Left → push Right, st2 reverses Root → Right → Left) | T=O(N) S=O(2N) |
 | `iterPostOrderUsingOneStack.java` | Iterative Post-order Traversal (1 Stack) | Iterative using 1 Stack (go Left, explore Right if exists, else pop & unwind right-child ancestors) | T=O(2N) S=O(N) |
 | `maxDepthInBT.java` | Maximum Depth of Binary Tree | Recursive DFS (`1 + max(lh, rh)`) | T=O(N) S=O(N) |
+| `checkBalancedTree.java` | Check for Balanced Binary Tree | Brute: Compute left/right heights at every node and recurse | T=O(N^2) S=O(N) |
 
 ---
 
