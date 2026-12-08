@@ -1,6 +1,6 @@
 # Striver DSA Practice (Java)
 
-This repository contains **128 Java solutions** covering arrays, pattern printing, recursion, sorting, binary search, trees, stacks, queues, linked lists, and bit manipulation — following the [Striver's A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/).
+This repository contains **129 Java solutions** covering arrays, pattern printing, recursion, sorting, binary search, trees, stacks, queues, linked lists, and bit manipulation — following the [Striver's A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/).
 
 Each problem includes **brute → better → optimal** approaches where applicable, with commented-out alternatives for learning.
 
@@ -161,6 +161,7 @@ Note: Most pattern programs use nested loops and are typically O(N^2) time with 
 | `iterPostOrderUsingOneStack.java` | Iterative Post-order Traversal (1 Stack) | Iterative using 1 Stack (go Left, explore Right if exists, else pop & unwind right-child ancestors) | T=O(2N) S=O(N) |
 | `maxDepthInBT.java` | Maximum Depth of Binary Tree | Recursive DFS (`1 + max(lh, rh)`) | T=O(N) S=O(N) |
 | `checkBalancedTree.java` | Check for Balanced Binary Tree | Brute (commented): height at each node; Optimal: bottom-up DFS returning `-1` on imbalance | Brute: T=O(N^2) S=O(N), Optimal: T=O(N) S=O(N) |
+| `diamerterOfTree.java` | Diameter of Binary Tree | Optimal: Single-pass DFS tracking `lh + rh` max in `dia[0]` while returning height | T=O(N) S=O(N) |
 
 ---
 
