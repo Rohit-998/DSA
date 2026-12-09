@@ -1,5 +1,6 @@
 
 public class sameTree {
+    // Optimal T=O(N) , S=O(N)
     public boolean isSameTree(TreeNode p, TreeNode q) {
         if (p == null || q == null) {
             return (p == q);
