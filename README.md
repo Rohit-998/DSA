@@ -1,6 +1,6 @@
 # Striver DSA Practice (Java)
 
-This repository contains **130 Java solutions** covering arrays, pattern printing, recursion, sorting, binary search, trees, stacks, queues, linked lists, and bit manipulation — following the [Striver's A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/).
+This repository contains **131 Java solutions** covering arrays, pattern printing, recursion, sorting, binary search, trees, stacks, queues, linked lists, and bit manipulation — following the [Striver's A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/).
 
 Each problem includes **brute → better → optimal** approaches where applicable, with commented-out alternatives for learning.
 
@@ -163,6 +163,7 @@ Note: Most pattern programs use nested loops and are typically O(N^2) time with 
 | `checkBalancedTree.java` | Check for Balanced Binary Tree | Brute (commented): height at each node; Optimal: bottom-up DFS returning `-1` on imbalance | Brute: T=O(N^2) S=O(N), Optimal: T=O(N) S=O(N) |
 | `diamerterOfTree.java` | Diameter of Binary Tree | Optimal: Single-pass DFS tracking `lh + rh` max in `dia[0]` while returning height | T=O(N) S=O(N) |
 | `MaximumPath.java` | Binary Tree Maximum Path Sum | Optimal: DFS clamping negative subtree paths to 0, tracking global max `lSum + rSum + root.val` | T=O(N) S=O(N) |
+| `sameTree.java` | Same Tree (Check if Two Binary Trees are Identical) | Optimal: Recursive pre-order DFS comparing node values and subtrees | T=O(N) S=O(N) |
 
 ---
 
