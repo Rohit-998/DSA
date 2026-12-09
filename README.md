@@ -1,6 +1,6 @@
 # Striver DSA Practice (Java)
 
-This repository contains **131 Java solutions** covering arrays, pattern printing, recursion, sorting, binary search, trees, stacks, queues, linked lists, and bit manipulation — following the [Striver's A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/).
+This repository contains **132 Java solutions** covering arrays, pattern printing, recursion, sorting, binary search, trees, stacks, queues, linked lists, and bit manipulation — following the [Striver's A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/).
 
 Each problem includes **brute → better → optimal** approaches where applicable, with commented-out alternatives for learning.
 
@@ -164,6 +164,7 @@ Note: Most pattern programs use nested loops and are typically O(N^2) time with 
 | `diamerterOfTree.java` | Diameter of Binary Tree | Optimal: Single-pass DFS tracking `lh + rh` max in `dia[0]` while returning height | T=O(N) S=O(N) |
 | `MaximumPath.java` | Binary Tree Maximum Path Sum | Optimal: DFS clamping negative subtree paths to 0, tracking global max `lSum + rSum + root.val` | T=O(N) S=O(N) |
 | `sameTree.java` | Same Tree (Check if Two Binary Trees are Identical) | Optimal: Recursive pre-order DFS comparing node values and subtrees | T=O(N) S=O(N) |
+| `zigZagTreversal.java` | Binary Tree Zigzag Level Order Traversal | Optimal: BFS using Queue (push Right → Left) with alternating level reverse | T=O(N) S=O(N) |
 
 ---
 
